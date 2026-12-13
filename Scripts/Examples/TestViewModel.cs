@@ -26,7 +26,7 @@ namespace ModelDrivenGUISystem.Examples {
             }
         }
         private void OnGUI() {
-            window = GUILayout.Window(GetInstanceID(), window, Window, name);
+            window = GUILayout.Window(GetEntityId().GetHashCode(), window, Window, name);
         }
         private void Window(int id) {
             view.Draw();

@@ -101,7 +101,7 @@ namespace ModelDrivenGUISystem.Examples {
 				ScreenExtension.ScaleGUIBasedOnDpi();
 			}
 
-			windowRect = GUILayout.Window(GetInstanceID(), windowRect, Window, name);
+			windowRect = GUILayout.Window(GetEntityId().GetHashCode(), windowRect, Window, name);
 
             var currSize = windowRect.size;
             currSize.x += Mathf.Max(0f, scrollSizeDiff.x);
